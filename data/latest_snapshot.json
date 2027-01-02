@@ -3,8 +3,8 @@
     "id": 1,
     "pair": "JPY/TWD",
     "rate": 0.20349,
-    "observed_at": "2027-01-01T02:40:15.223824+00:00",
-    "observed_date": "2027-01-01"
+    "observed_at": "2027-01-02T02:38:53.085474+00:00",
+    "observed_date": "2027-01-02"
   },
   "prices": [
     {
@@ -16,8 +16,8 @@
       "price": 29800.0,
       "currency": "JPY",
       "price_twd": 6064.0,
-      "observed_at": "2027-01-01T02:43:43.771058+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:51.484036+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/jp/shop/buy-airpods/airpods-4",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -31,8 +31,8 @@
       "price": 5990.0,
       "currency": "TWD",
       "price_twd": 5990.0,
-      "observed_at": "2027-01-01T02:43:43.771058+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:51.484036+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/tw/shop/buy-airpods/airpods-4",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -46,8 +46,8 @@
       "price": 99800.0,
       "currency": "JPY",
       "price_twd": 20308.0,
-      "observed_at": "2027-01-01T02:42:52.766219+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:37.330543+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/jp/shop/buy-ipad/ipad-mini",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -61,8 +61,8 @@
       "price": 19900.0,
       "currency": "TWD",
       "price_twd": 19900.0,
-      "observed_at": "2027-01-01T02:42:52.766219+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:37.330543+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/tw/shop/buy-ipad/ipad-mini",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -76,8 +76,8 @@
       "price": 116800.0,
       "currency": "JPY",
       "price_twd": 23768.0,
-      "observed_at": "2027-01-01T02:43:19.537518+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:44.161860+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/jp/shop/buy-ipad/ipad-mini",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -91,8 +91,8 @@
       "price": 23400.0,
       "currency": "TWD",
       "price_twd": 23400.0,
-      "observed_at": "2027-01-01T02:43:19.537518+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:44.161860+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/tw/shop/buy-ipad/ipad-mini",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -106,8 +106,8 @@
       "price": 209800.0,
       "currency": "JPY",
       "price_twd": 42692.0,
-      "observed_at": "2027-01-01T02:42:27.130913+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:30.709419+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/jp/shop/buy-ipad/ipad-pro",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -121,8 +121,8 @@
       "price": 39900.0,
       "currency": "TWD",
       "price_twd": 39900.0,
-      "observed_at": "2027-01-01T02:42:27.130913+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:30.709419+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/tw/shop/buy-ipad/ipad-pro",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -136,8 +136,8 @@
       "price": 184800.0,
       "currency": "JPY",
       "price_twd": 37605.0,
-      "observed_at": "2027-01-01T02:41:08.189327+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:07.478742+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/jp/shop/buy-mac/macbook-air",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -151,8 +151,8 @@
       "price": 35900.0,
       "currency": "TWD",
       "price_twd": 35900.0,
-      "observed_at": "2027-01-01T02:41:08.189327+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:07.478742+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/tw/shop/buy-mac/macbook-air",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -166,8 +166,8 @@
       "price": 219800.0,
       "currency": "JPY",
       "price_twd": 44727.0,
-      "observed_at": "2027-01-01T02:41:34.485141+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:15.479407+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/jp/shop/buy-mac/macbook-air",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -181,8 +181,8 @@
       "price": 42900.0,
       "currency": "TWD",
       "price_twd": 42900.0,
-      "observed_at": "2027-01-01T02:41:34.485141+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:15.479407+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.apple.com/tw/shop/buy-mac/macbook-air",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -196,8 +196,8 @@
       "price": 49980.0,
       "currency": "JPY",
       "price_twd": 10170.0,
-      "observed_at": "2027-01-01T02:44:10.110140+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:56.457973+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.nintendo.co.jp/corporate/release/2025/250402.html",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -211,8 +211,8 @@
       "price": 15880.0,
       "currency": "TWD",
       "price_twd": 15880.0,
-      "observed_at": "2027-01-01T02:44:10.110140+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:39:56.457973+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://www.nintendo.com/tw/hardware/switch2/lineup/",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -226,8 +226,8 @@
       "price": 79980.0,
       "currency": "JPY",
       "price_twd": 16275.0,
-      "observed_at": "2027-01-01T02:44:36.315802+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:40:02.314651+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://pur.store.sony.jp/ps5/products/2025_daysofplay/CFI-2000A01_purchase/",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
@@ -241,8 +241,8 @@
       "price": 19989.0,
       "currency": "TWD",
       "price_twd": 19989.0,
-      "observed_at": "2027-01-01T02:44:36.315802+00:00",
-      "observed_date": "2027-01-01",
+      "observed_at": "2027-01-02T02:40:02.314651+00:00",
+      "observed_date": "2027-01-02",
       "url": "https://store.sony.com.tw/product/show/8a818bc39abee3b1019ae7e393340f04",
       "note": "Official new MSRP; verified 2026-09-06",
       "condition": "new"
